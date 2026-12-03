@@ -1,0 +1,268 @@
+EXTRACTED LINKS — Shopify Nigeria Partners page
+Unique link destinations: 128 (from 144 anchor elements)
+
+1. Link/button label: Skip to Content / Back to the top
+   URL: https://www.shopify.com/ng/partners#main
+2. Link/button label: [no visible label] / Partners
+   URL: https://www.shopify.com/ng/partners
+3. Link/button label: Find a partner / Hire a Partner
+   URL: https://www.shopify.com/ng/partners/directory
+4. Link/button label: Log in
+   URL: https://partners.shopify.com/organizations
+5. Link/button label: Sign up / Become a partner
+   URL: https://partners.shopify.com/signup?locale=en-NG
+6. Link/button label: Build apps / Shape how the world shops and sells. Build for buyers, merchants, or POS users and deploy your app across checkout, storefronts, and beyond. / Link to the Shopify App documentation
+   URL: https://shopify.dev/docs/apps/build
+7. Link/button label: Build stores / Transform how brands show up online. Create bespoke storefronts for merchants or sell public themes using Shopify’s flexible frameworks and APIs. / Link to the Storefront documentation
+   URL: https://shopify.dev/docs/storefronts
+8. Link/button label: Build businesses / Deliver expert services that help merchants grow. Launch stores, migrate platforms, drive traffic, and everything in between. / Link to the Shopify Partner Program
+   URL: https://help.shopify.com/en/partners/partner-program/how-to-earn
+9. Link/button label: Case study
+   URL: https://www.shopify.com/partners/blog/domaine-doubles-their-client-base-and-team-by-building-a-shopify-practice
+10. Link/button label: Dev Docs / Developer Docs
+   URL: https://shopify.dev/docs
+11. Link/button label: Dev Community Forum
+   URL: https://community.shopify.dev
+12. Link/button label: Partner Blog
+   URL: https://www.shopify.com/partners/blog
+13. Link/button label: Shopify Devs on X
+   URL: https://x.com/ShopifyDevs
+14. Link/button label: Built for Shopify
+   URL: https://shopify.dev/docs/built-for-shopify
+15. Link/button label: Shopify Editions
+   URL: https://www.shopify.com/editions
+16. Link/button label: DotDev
+   URL: https://www.youtube.com/watch?v=IRuQRRc8Npo&list=PLvQF73bM4-5Wr_LdFZkrXqD9hpGhl8pjo&index=16
+17. Link/button label: What is Shopify?
+   URL: https://www.shopify.com/ng/blog/what-is-shopify
+18. Link/button label: Careers
+   URL: https://www.shopify.com/careers
+19. Link/button label: Investors
+   URL: https://www.shopify.com/investors
+20. Link/button label: Newsroom
+   URL: https://www.shopify.com/news
+21. Link/button label: Sustainability
+   URL: https://www.shopify.com/ng/climate
+22. Link/button label: Theme Store
+   URL: https://themes.shopify.com/
+23. Link/button label: App Store
+   URL: https://apps.shopify.com/
+24. Link/button label: Affiliates
+   URL: https://www.shopify.com/ng/affiliates
+25. Link/button label: Blog
+   URL: https://www.shopify.com/ng/blog
+26. Link/button label: Compare Shopify
+   URL: https://www.shopify.com/ng/compare
+27. Link/button label: Guides
+   URL: https://www.shopify.com/ng/blog/topics/guides
+28. Link/button label: Free Tools
+   URL: https://www.shopify.com/ng/tools
+29. Link/button label: Changelog
+   URL: https://changelog.shopify.com
+30. Link/button label: Shopify Help Center
+   URL: https://help.shopify.com/en
+31. Link/button label: Community Forum
+   URL: https://community.shopify.com/
+32. Link/button label: Service Status
+   URL: https://shopifystatus.com
+33. Link/button label: Confirm / Nigeria | English
+   URL: https://www.shopify.com/ng/partners?country=ng&lang=en
+34. Link/button label: Argentina | Español
+   URL: https://www.shopify.com/ar/partners?country=ar&lang=es
+35. Link/button label: Australia | English
+   URL: https://www.shopify.com/au/partners?country=au&lang=en
+36. Link/button label: Austria | Deutsch
+   URL: https://www.shopify.com/at/partners?country=at&lang=de
+37. Link/button label: Bangladesh | বাংলা
+   URL: https://www.shopify.com/bd/partners?country=bd&lang=bn
+38. Link/button label: Belarus | Russian
+   URL: https://www.shopify.com/by/partners?country=by&lang=ru
+39. Link/button label: Belgium | Nederlands
+   URL: https://www.shopify.com/be/partners?country=be&lang=nl
+40. Link/button label: Belgium | German
+   URL: https://www.shopify.com/be-de/partners?country=be&lang=de
+41. Link/button label: Belgium | Français
+   URL: https://www.shopify.com/be-fr/partenaires?country=be&lang=fr
+42. Link/button label: Brazil | Português
+   URL: https://www.shopify.com/br/parcerias?country=br&lang=pt
+43. Link/button label: Bulgaria | Bulgarian
+   URL: https://www.shopify.com/bg/partners?country=bg&lang=bg
+44. Link/button label: Canada | English
+   URL: https://www.shopify.com/ca/partners?country=ca&lang=en
+45. Link/button label: Canada | Français
+   URL: https://www.shopify.com/ca-fr/partenaires?country=ca&lang=fr
+46. Link/button label: Chile | Español
+   URL: https://www.shopify.com/cl/partners?country=cl&lang=es
+47. Link/button label: Colombia | Español
+   URL: https://www.shopify.com/co/partners?country=co&lang=es
+48. Link/button label: Croatia | Hrvatski
+   URL: https://www.shopify.com/hr/partners?country=hr&lang=hr
+49. Link/button label: Czech Republic | Čeština
+   URL: https://www.shopify.com/cz/partners?country=cz&lang=cs
+50. Link/button label: Denmark | Dansk
+   URL: https://www.shopify.com/dk/partnere?country=dk&lang=da
+51. Link/button label: Egypt | العربية
+   URL: https://www.shopify.com/eg/partners?country=eg&lang=ar
+52. Link/button label: Estonia | Eesti
+   URL: https://www.shopify.com/ee/partners?country=ee&lang=et
+53. Link/button label: Finland | Suomi
+   URL: https://www.shopify.com/fi/partners?country=fi&lang=fi
+54. Link/button label: France | Français
+   URL: https://www.shopify.com/fr/partenaires?country=fr&lang=fr
+55. Link/button label: Georgia | ქართული
+   URL: https://www.shopify.com/ge/partners?country=ge&lang=ka
+56. Link/button label: Germany | Deutsch
+   URL: https://www.shopify.com/de/partners?country=de&lang=de
+57. Link/button label: Greece | Greek
+   URL: https://www.shopify.com/gr/partners?country=gr&lang=el
+58. Link/button label: Hong Kong SAR | 繁體中文
+   URL: https://www.shopify.com/hk/partners?country=hk&lang=zh
+59. Link/button label: Hong Kong SAR | English
+   URL: https://www.shopify.com/hk-en/partners?country=hk&lang=en
+60. Link/button label: Hungary | Hungarian
+   URL: https://www.shopify.com/hu/partners?country=hu&lang=hu
+61. Link/button label: India | Hindi
+   URL: https://www.shopify.com/in-hi/partners?country=in&lang=hi
+62. Link/button label: India | English
+   URL: https://www.shopify.com/in/partners?country=in&lang=en
+63. Link/button label: India | বাংলা
+   URL: https://www.shopify.com/in-bn/partners?country=in&lang=bn
+64. Link/button label: India | ગુજરાતી
+   URL: https://www.shopify.com/in-gu/partners?country=in&lang=gu
+65. Link/button label: India | मराठी
+   URL: https://www.shopify.com/in-mr/partners?country=in&lang=mr
+66. Link/button label: India | தமிழ்
+   URL: https://www.shopify.com/in-ta/partners?country=in&lang=ta
+67. Link/button label: India | తెలుగు
+   URL: https://www.shopify.com/in-te/partners?country=in&lang=te
+68. Link/button label: Indonesia | Indonesian
+   URL: https://www.shopify.com/id-id/partners?country=id&lang=id
+69. Link/button label: Indonesia | English
+   URL: https://www.shopify.com/id/partners?country=id&lang=en
+70. Link/button label: Ireland | English
+   URL: https://www.shopify.com/ie/partners?country=ie&lang=en
+71. Link/button label: Israel | English
+   URL: https://www.shopify.com/il/partners?country=il&lang=en
+72. Link/button label: Israel | עברית
+   URL: https://www.shopify.com/il-he/partners?country=il&lang=he
+73. Link/button label: Italy | Italiano
+   URL: https://www.shopify.com/it/partner?country=it&lang=it
+74. Link/button label: Japan | 日本語
+   URL: https://www.shopify.com/jp/partners?country=jp&lang=ja
+75. Link/button label: Korea | 한국어
+   URL: https://www.shopify.com/kr/partners?country=kr&lang=ko
+76. Link/button label: Latvia | Latviešu
+   URL: https://www.shopify.com/lv/partners?country=lv&lang=lv
+77. Link/button label: Lithuania | Lithuanian
+   URL: https://www.shopify.com/lt/partners?country=lt&lang=lt
+78. Link/button label: Malaysia | English
+   URL: https://www.shopify.com/my/partners?country=my&lang=en
+79. Link/button label: Malaysia | Bahasa Melayu
+   URL: https://www.shopify.com/my-ms/partners?country=my&lang=ms
+80. Link/button label: Mexico | Español
+   URL: https://www.shopify.com/mx/partners?country=mx&lang=es
+81. Link/button label: Netherlands | Nederlands
+   URL: https://www.shopify.com/nl/partners?country=nl&lang=nl
+82. Link/button label: New Zealand | English
+   URL: https://www.shopify.com/nz/partners?country=nz&lang=en
+83. Link/button label: Norway | Norge
+   URL: https://www.shopify.com/no/partners?country=no&lang=nb
+84. Link/button label: Norway | English
+   URL: https://www.shopify.com/no-en/partners?country=no&lang=en
+85. Link/button label: Pakistan | English
+   URL: https://www.shopify.com/pk/partners?country=pk&lang=en
+86. Link/button label: Pakistan | اردو
+   URL: https://www.shopify.com/pk-ur/partners?country=pk&lang=ur
+87. Link/button label: Peru | Español
+   URL: https://www.shopify.com/pe/partners?country=pe&lang=es
+88. Link/button label: Philippines | English
+   URL: https://www.shopify.com/ph/partners?country=ph&lang=en
+89. Link/button label: Poland | Polski
+   URL: https://www.shopify.com/pl/partners?country=pl&lang=pl
+90. Link/button label: Portugal | Português
+   URL: https://www.shopify.com/pt/parcerias?country=pt&lang=pt
+91. Link/button label: Romania | Romanian
+   URL: https://www.shopify.com/ro/partners?country=ro&lang=ro
+92. Link/button label: Saudi Arabia | العربية
+   URL: https://www.shopify.com/sa/partners?country=sa&lang=ar
+93. Link/button label: Serbia | Srpski (latinica)
+   URL: https://www.shopify.com/rs/partners?country=rs&lang=sr
+94. Link/button label: Singapore | English
+   URL: https://www.shopify.com/sg/partners?country=sg&lang=en
+95. Link/button label: Slovakia | Slovenčina
+   URL: https://www.shopify.com/sk/partners?country=sk&lang=sk
+96. Link/button label: Slovenia | Slovenščina
+   URL: https://www.shopify.com/si/partners?country=si&lang=sl
+97. Link/button label: South Africa | English
+   URL: https://www.shopify.com/za/partners?country=za&lang=en
+98. Link/button label: Spain | Español
+   URL: https://www.shopify.com/es-es/partners?country=es&lang=es
+99. Link/button label: Spain | Euskara
+   URL: https://www.shopify.com/es-eu/partners?country=es&lang=eu
+100. Link/button label: Spain | Català
+   URL: https://www.shopify.com/es-ca/partners?country=es&lang=ca
+101. Link/button label: Spain | Galego
+   URL: https://www.shopify.com/es-gl/partners?country=es&lang=gl
+102. Link/button label: Sweden | Svenska
+   URL: https://www.shopify.com/se/partners?country=se&lang=sv
+103. Link/button label: Switzerland | Deutsch
+   URL: https://www.shopify.com/ch/partners?country=ch&lang=de
+104. Link/button label: Switzerland | Français
+   URL: https://www.shopify.com/ch-fr/partenaires?country=ch&lang=fr
+105. Link/button label: Switzerland | Italiano
+   URL: https://www.shopify.com/ch-it/partner?country=ch&lang=it
+106. Link/button label: Taiwan | 繁體中文
+   URL: https://www.shopify.com/tw/partners?country=tw&lang=zh
+107. Link/button label: Thailand | ไทย
+   URL: https://www.shopify.com/th/partners?country=th&lang=th
+108. Link/button label: Türkiye | Türkçe
+   URL: https://www.shopify.com/tr/partners?country=tr&lang=tr
+109. Link/button label: UAE | English
+   URL: https://www.shopify.com/ae/partners?country=ae&lang=en
+110. Link/button label: UAE | العربية
+   URL: https://www.shopify.com/ae-ar/partners?country=ae&lang=ar
+111. Link/button label: UK | English
+   URL: https://www.shopify.com/uk/partners?country=gb&lang=en
+112. Link/button label: Ukraine | Українська
+   URL: https://www.shopify.com/ua/partners?country=ua&lang=uk
+113. Link/button label: USA | English
+   URL: https://www.shopify.com/partners?country=us&lang=en
+114. Link/button label: USA | Español (Intl.)
+   URL: https://www.shopify.com/es/partners?country=us&lang=es
+115. Link/button label: USA | 简体中文
+   URL: https://www.shopify.com/zh/partners?country=us&lang=zh
+116. Link/button label: Vietnam | Tiếng Việt
+   URL: https://www.shopify.com/vn/partners?country=vn&lang=vi
+117. Link/button label: Terms of Service
+   URL: https://www.shopify.com/ng/legal/terms
+118. Link/button label: Legal
+   URL: https://www.shopify.com/ng/legal
+119. Link/button label: Privacy Policy
+   URL: https://www.shopify.com/ng/legal/privacy
+120. Link/button label: Sitemap
+   URL: https://www.shopify.com/ng/sitemap
+121. Link/button label: Your Privacy Choices
+   URL: https://privacy.shopify.com/en
+122. Link/button label: External source: Facebook (Opens in a new window)
+   URL: https://www.facebook.com/shopify
+123. Link/button label: External source: Twitter (Opens in a new window)
+   URL: https://twitter.com/shopify
+124. Link/button label: External source: YouTube (Opens in a new window)
+   URL: https://www.youtube.com/user/shopify
+125. Link/button label: External source: Instagram (Opens in a new window)
+   URL: https://www.instagram.com/shopify/
+126. Link/button label: External source: TikTok (Opens in a new window)
+   URL: https://www.tiktok.com/@shopify
+127. Link/button label: External source: LinkedIn (Opens in a new window)
+   URL: https://www.linkedin.com/company/shopify
+128. Link/button label: External source: Pinterest (Opens in a new window)
+   URL: https://www.pinterest.com/shopify/
+
+BUTTON ELEMENTS (not direct links)
+1. [icon/visual only] | aria-label: Menu | component: navigation-toggle-open
+2. [icon/visual only] | aria-label: Previous Testimonial | component: button-interface
+3. [icon/visual only] | aria-label: Play Testimonial | component: button-interface
+4. [icon/visual only] | aria-label: Next Testimonial | component: button-interface
+5. Nigeria | English | aria-label: Region Navigation. Current: Nigeria | English | component: region-selector-trigger
+6. [icon/visual only] | aria-label: Close modal | component: region-selector-close
+7. Nigeria | English | aria-label: Region Navigation. Current: Nigeria | English | component: region-selector-noscript-trigger
