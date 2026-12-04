@@ -1,0 +1,24 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/shopify_dev.html"
+  to = "/program.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/Shopify_partner.html"
+  to = "/partners.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 404

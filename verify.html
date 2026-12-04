@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify a Shopify Partner</title><link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="/" aria-label="Shopify Partners home"><img src="/shopify partner.svg" alt="Shopify Partners"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="main-navigation" class="main-nav"><a href="/partners.html">Ways to partner</a><a href="/program.html">Education</a><a href="https://shopify.dev/docs" target="_blank" rel="noopener">Resources</a><a href="/verify.html">Find a partner</a></nav>
+    <div class="header-actions"><a class="login-link" href="https://partners.shopify.com/organizations" target="_blank" rel="noopener">Log in</a><a class="button button-dark button-small" href="https://accounts.shopify.com/signup?rid=4f91a2bb-9b4b-47fd-87b5-df6d38920fde" target="_blank" rel="noopener">Sign up</a></div>
+  </div></header>
+  <main class="content-section"><div class="page-shell verify-layout">
+    <div class="verify-intro"><p class="eyebrow">Partner verification</p><h2>Verify a Shopify partner</h2><p>Enter a partner code to confirm the business and view its verified profile.</p></div>
+    <div class="verify-panel"><h2>Partner verification</h2>
+      <form class="verify-form" id="verifyForm"><input class="field-control" id="partnerCode" name="partner_code" placeholder="Enter partner code" autocomplete="off" required><button class="button button-dark" type="submit">Verify</button></form>
+      <div class="status-message" id="verifyStatus" role="status"></div>
+      <div class="partner-result" id="partnerResult">
+        <div class="result-kicker">VERIFIED SHOPIFY PARTNER</div>
+        <div class="result-body">
+          <h3 id="resultName"></h3>
+          <div class="result-row">Partner ID: <strong id="resultCode"></strong></div>
+          <button class="button button-dark" id="viewPartnerInformation" type="button" aria-expanded="false" aria-controls="partnerDetailsPanel">View full partner details</button>
+          <section class="partner-details-dropdown" id="partnerDetailsPanel" aria-label="Full partner details" hidden>
+            <h4 id="profileFullName"></h4>
+            <p id="profileSummary" class="result-subtitle"></p>
+            <dl class="profile-details">
+              <div><dt>Partner ID</dt><dd id="profileCode"></dd></div>
+              <div><dt>Status</dt><dd id="profileStatus"></dd></div>
+              <div><dt>Skills</dt><dd id="profileSkills"></dd></div>
+              <div><dt>Services</dt><dd id="profileServices"></dd></div>
+              <div><dt>Years of experience</dt><dd id="profileExperience"></dd></div>
+              <div><dt>Stores handled</dt><dd id="profileStores"></dd></div>
+              <div><dt>Personal email</dt><dd><a id="profileEmail"></a></dd></div>
+              <div><dt>Website</dt><dd><a id="profileWebsite" target="_blank" rel="noopener noreferrer"></a></dd></div>
+            </dl>
+            <button class="button button-outline close-details-button" id="closePartnerDetails" type="button">Close details</button>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div></main>
+  <footer class="site-footer"><div class="page-shell footer-grid"><div><img src="/shopify partner.svg" alt="Shopify Partners" class="footer-logo"><p>Partner with merchants building the future of commerce.</p></div><div><h2>Resources</h2><a href="https://shopify.dev/docs" target="_blank" rel="noopener">Developer docs</a><a href="https://community.shopify.dev" target="_blank" rel="noopener">Dev community</a></div><div><h2>Programs</h2><a href="/partners.html">Ways to partner</a><a href="/program.html">Shopify.dev program</a></div><div><h2>Legal</h2><a href="https://www.shopify.com/ng/legal/terms" target="_blank" rel="noopener">Terms</a><a href="https://www.shopify.com/ng/legal/privacy" target="_blank" rel="noopener">Privacy</a></div></div></footer>
+  <script src="/config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script><script src="/app.js"></script><script src="/verify.js"></script>
+</body>
+</html>

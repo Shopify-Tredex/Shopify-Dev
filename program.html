@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify.dev Program</title><link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="/" aria-label="Shopify Partners home"><img src="/shopify partner.svg" alt="Shopify Partners"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="main-navigation" class="main-nav"><a href="/partners.html">Ways to partner</a><a href="/program.html">Education</a><a href="https://shopify.dev/docs" target="_blank" rel="noopener">Resources</a><a href="/verify.html">Find a partner</a></nav>
+    <div class="header-actions"><a class="login-link" href="https://partners.shopify.com/organizations" target="_blank" rel="noopener">Log in</a><a class="button button-dark button-small" href="#apply">Apply now</a></div>
+  </div></header>
+  <main>
+    <section class="inner-hero"><div class="page-shell"><p class="eyebrow">Shopify.dev program</p><h1>Grow your store</h1><p>Apply for practical resources, developer support, promotional opportunities, and guided growth.</p></div></section>
+    <section class="content-section page-shell"><div class="section-heading"><p class="eyebrow">Program benefits</p><h2>Everything you need to move forward</h2></div>
+      <div class="program-grid-cards">
+        <article class="program-card"><div class="pathway-mark">01</div><h3>Reach your first 20 sales</h3><p>Get a focused path of resources for acquisition, conversion, and retention.</p></article>
+        <article class="program-card"><div class="pathway-mark">02</div><h3>Get direct visibility</h3><p>Surface your store through eligible Shopify merchant and partner channels.</p></article>
+        <article class="program-card"><div class="pathway-mark">03</div><h3>Receive store protection</h3><p>Get guidance and warning windows when policy or setup issues need attention.</p></article>
+        <article class="program-card"><div class="pathway-mark">04</div><h3>Work with a developer</h3><p>Access support for setup, bugs, themes, integrations, and customizations.</p></article>
+        <article class="program-card"><div class="pathway-mark">05</div><h3>Improve your margin</h3><p>Learn pricing, bundling, upsell, and campaign approaches that support profit.</p></article>
+        <article class="program-card"><div class="pathway-mark">06</div><h3>Unlock discounts</h3><p>Discover eligible savings on themes, apps, and Shopify services as you grow.</p></article>
+      </div>
+    </section>
+    <section id="apply" class="content-section application-section"><div class="page-shell application-grid">
+      <div><p class="eyebrow">Application</p><h2>Apply for the Shopify.dev program</h2><p>Your application is sent securely by email. We will review the store and respond within 48 hours.</p></div>
+      <form class="application-form" id="applicationForm">
+        <div><label for="storeName">Store name</label><input class="field-control" id="storeName" name="store_name" required></div>
+        <div><label for="storeEmail">Store email</label><input class="field-control" id="storeEmail" name="store_email" type="email" required></div>
+        <div class="full"><label for="storeUrl">Store URL</label><input class="field-control" id="storeUrl" name="store_url" type="url" placeholder="https://yourstore.myshopify.com" required></div>
+        <div><label for="ownerName">Owner name</label><input class="field-control" id="ownerName" name="owner_name" required></div>
+        <div><label for="partnerId">Partner ID</label><input class="field-control" id="partnerId" name="partner_id" placeholder="SHP-000-0000"></div>
+        <div class="full"><label for="storeGoals">What do you want to achieve?</label><textarea class="field-control" id="storeGoals" name="store_goals" required></textarea></div>
+        <div class="form-actions"><button class="button button-dark" id="submitApplication" type="submit">Submit application</button><p class="form-note" id="formStatus" role="status" aria-live="polite">Your application will be sent securely by email.</p></div>
+      </form>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="page-shell footer-grid"><div><img src="/shopify partner.svg" alt="Shopify Partners" class="footer-logo"><p>Partner with merchants building the future of commerce.</p></div><div><h2>Resources</h2><a href="https://shopify.dev/docs" target="_blank" rel="noopener">Developer docs</a><a href="https://community.shopify.dev" target="_blank" rel="noopener">Dev community</a></div><div><h2>Programs</h2><a href="/partners.html">Ways to partner</a><a href="/program.html">Shopify.dev program</a></div><div><h2>Legal</h2><a href="https://www.shopify.com/ng/legal/terms" target="_blank" rel="noopener">Terms</a><a href="https://www.shopify.com/ng/legal/privacy" target="_blank" rel="noopener">Privacy</a></div></div></footer>
+  <script src="/config.js"></script><script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script><script src="/app.js"></script><script src="/email.js"></script>
+</body>
+</html>

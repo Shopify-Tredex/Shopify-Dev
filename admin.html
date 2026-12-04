@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Partner Admin</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="admin-page">
+  <header class="admin-topbar">
+    <a class="brand" href="/" aria-label="Shopify Partners home"><img src="/shopify partner.svg" alt="Shopify Partners"></a>
+    <span class="admin-topbar-label">Partner administration</span>
+    <a class="button button-outline button-small" href="/">View website</a>
+  </header>
+  <main>
+    <section id="authView" class="auth-card">
+      <p class="eyebrow">Private portal</p>
+      <h1>Admin sign in</h1>
+      <p>Sign in with an authorized admin account to manage partner profiles.</p>
+      <form id="adminLogin">
+        <label for="adminEmail">Email</label>
+        <input class="field-control" id="adminEmail" type="email" autocomplete="username" required>
+        <label for="adminPassword">Password</label>
+        <input class="field-control" id="adminPassword" type="password" autocomplete="current-password" required>
+        <button class="button button-dark" type="submit">Sign in</button>
+        <p id="adminAuthStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <div id="adminView" class="admin-layout" hidden>
+      <aside class="admin-sidebar">
+        <strong>Partner Admin</strong>
+        <span class="admin-sidebar-caption">Directory management</span>
+        <button class="admin-sidebar-link active" type="button">Partner profiles</button>
+        <button class="admin-sidebar-link" id="adminLogout" type="button">Sign out</button>
+      </aside>
+      <section class="admin-main">
+        <div class="admin-heading">
+          <div>
+            <p class="eyebrow">Directory management</p>
+            <h1>Partner profiles</h1>
+            <p>Manage the active profiles shown on the public verification page.</p>
+          </div>
+          <button class="button button-dark" id="addPartner" type="button">Add partner</button>
+        </div>
+        <div class="admin-toolbar">
+          <label class="sr-only" for="partnerSearch">Search by partner name or ID</label>
+          <input class="field-control" id="partnerSearch" placeholder="Search partner name or ID">
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>Name</th><th>Partner ID</th><th>Skills</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody id="partnersTable"><tr><td colspan="5">Loading partners...</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div class="modal" id="partnerModal" aria-hidden="true">
+    <div class="modal-card admin-form-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closePartnerModal" type="button" aria-label="Close partner form">×</button>
+      <p class="eyebrow">Partner profile</p>
+      <h2 id="modalTitle">Add partner</h2>
+      <form id="partnerForm">
+        <div class="modal-grid">
+          <div><label for="partnerName">Partner name</label><input class="field-control" id="partnerName" name="name" required></div>
+          <div><label for="partnerCode">Partner ID</label><input class="field-control" id="partnerCode" name="partner_code" required></div>
+          <div><label for="partnerStatus">Status</label><select class="field-control" id="partnerStatus" name="status"><option value="active">Active</option><option value="pending">Pending</option><option value="inactive">Inactive</option></select></div>
+          <div><label for="partnerWebsite">Website</label><input class="field-control" id="partnerWebsite" name="website" type="url" placeholder="https://"></div>
+          <div><label for="partnerEmail">Personal email</label><input class="field-control" id="partnerEmail" name="personal_email" type="email"></div>
+          <div><label for="partnerExperience">Years of experience</label><input class="field-control" id="partnerExperience" name="experience_years" type="number" min="0" step="1"></div>
+          <div><label for="partnerStores">Stores handled</label><input class="field-control" id="partnerStores" name="stores_handled" type="number" min="0" step="1"></div>
+          <div class="full"><label for="partnerSkills">Skills set</label><textarea class="field-control" id="partnerSkills" name="skills" rows="3" placeholder="Store development, email marketing, migrations"></textarea></div>
+          <div class="full"><label for="partnerServices">Services / profile summary</label><input class="field-control" id="partnerServices" name="services" placeholder="Optional profile summary"></div>
+        </div>
+        <div class="modal-actions">
+          <button class="button button-outline" id="cancelModal" type="button">Cancel</button>
+          <button class="button button-dark" type="submit">Save partner</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="/admin.js"></script>
+</body>
+</html>

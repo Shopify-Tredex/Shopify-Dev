@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Preparing your application</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/application-progress.js" defer></script>
+</head>
+<body>
+  <main class="application-progress">
+    <section class="loading-view" id="loadingView" aria-live="polite">
+      <img class="progress-logo" src="/shopify_logo.png" alt="Shopify logo">
+      <p class="eyebrow">Shopify.dev program</p>
+      <h1 id="loadingTitle">Sending your application</h1>
+      <p id="loadingDescription">Your application was sent. Preparing your next steps.</p>
+      <div class="loading-track" role="progressbar" aria-label="Preparing your application" aria-valuemin="0" aria-valuemax="100">
+        <span class="loading-bar-fill" id="loadingBar"></span>
+      </div>
+    </section>
+    <section class="verification-view" id="verificationView" aria-live="polite" hidden>
+      <img class="progress-logo progress-logo-small" src="/shopify_logo.png" alt="">
+      <p class="eyebrow">Shopify.dev program</p>
+      <h1 id="verificationTitle">Preparing your next steps</h1>
+      <p id="verificationDescription">Your email submission was accepted. These checks do not represent Shopify approval or verification.</p>
+      <ol class="verification-steps" id="verificationSteps">
+        <li><span class="step-check" aria-hidden="true"></span><span>Application email sent</span></li>
+        <li><span class="step-check" aria-hidden="true"></span><span>Information ready for review</span></li>
+        <li><span class="step-check" aria-hidden="true"></span><span>Contact options prepared</span></li>
+      </ol>
+    </section>
+    <noscript><p>Continue to your contact options: <a href="/application-contacts.html">open the next page</a>.</p></noscript>
+  </main>
+</body>
+</html>
